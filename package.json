@@ -1,0 +1,25 @@
+{
+  "name": "utilidades",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Base para ferramentas desktop locais com Electron, Vite, React e TypeScript.",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "tools/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @utilidades/desktop",
+    "build": "npm run build --workspace @utilidades/desktop",
+    "package": "npm run package --workspace @utilidades/desktop",
+    "dist": "npm run dist --workspace @utilidades/desktop",
+    "setup:transcriber": "powershell -ExecutionPolicy Bypass -File tools/audio-transcriber/scripts/setup.ps1",
+    "typecheck": "npm run typecheck --workspace @utilidades/desktop"
+  },
+  "devDependencies": {
+    "electron": "30.5.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
